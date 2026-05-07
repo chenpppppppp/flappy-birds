@@ -1,0 +1,316 @@
+{
+  "6eb24411-cdfa-49f7-9216-4619e2c8f4b8": {
+    "url": "db://assets/animations",
+    "value": {},
+    "versionCode": 1
+  },
+  "876ae428-7011-4145-b43b-e89282e05a74": {
+    "url": "db://assets/prefabs",
+    "value": {},
+    "versionCode": 1
+  },
+  "0679ead7-2f83-4674-afd0-46d6d05a1555": {
+    "url": "db://assets/resources",
+    "value": {},
+    "versionCode": 1
+  },
+  "aad6da21-fad9-4627-85f0-a7e977a43a7d": {
+    "url": "db://assets/scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "71b2ed3d-dc23-476a-aa76-b9ef74ae5934": {
+    "url": "db://assets/resources/images",
+    "value": {},
+    "versionCode": 1
+  },
+  "f6f28ad6-ae3d-416a-b42a-3dc298a0f8f1": {
+    "url": "db://assets/scripts/bgControl.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "4fb3be0f-4388-46df-9a26-8caa69595bdd": {
+    "url": "db://assets/scripts/birdControl.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "d383274c-9656-4091-9b51-c1df2f089ec0": {
+    "url": "db://assets/scripts/pipeControl-001.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "5a8c70e7-ca3e-43df-89f9-c4119cf4b435": {
+    "url": "db://assets/scripts/pipeControl.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "0365aa7b-03ea-4ac2-bc45-ff9bc6b35a60": {
+    "url": "db://assets/scripts/StateManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "b7779df4-9c57-4973-9413-3a4f084366a6": {
+    "url": "db://assets/scripts/titleControl.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "3213dd78-cf3a-41d9-8ed6-b45effcc44c2": {
+    "url": "db://assets/scene.scene",
+    "value": {
+      "depends": [
+        "be9897b1-0a2b-4ba4-89e2-fae31b0156bd",
+        "5bb4f890-9e04-486e-8e01-26ada5df107b@f9941",
+        "335da64c-dc76-4b2c-ad9d-103cdf8f6486",
+        "d1c5a140-438d-4899-b8fc-f82f041496ef@f9941",
+        "d053b1fd-e852-4d12-a53a-bdd812747502@f9941",
+        "d163c6b6-0e05-4526-a315-9aa70227a857",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "9031c925-78d4-424b-b09c-e133dcfc84d0"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "f6f28ad6-ae3d-416a-b42a-3dc298a0f8f1",
+        "4fb3be0f-4388-46df-9a26-8caa69595bdd",
+        "d383274c-9656-4091-9b51-c1df2f089ec0",
+        "5a8c70e7-ca3e-43df-89f9-c4119cf4b435",
+        "b7779df4-9c57-4973-9413-3a4f084366a6"
+      ]
+    },
+    "versionCode": 2
+  },
+  "335da64c-dc76-4b2c-ad9d-103cdf8f6486": {
+    "url": "db://assets/animations/fly.anim",
+    "value": {
+      "depends": [
+        "5bb4f890-9e04-486e-8e01-26ada5df107b@f9941",
+        "baf135e9-f99a-4adf-b16e-2a7da92849c3@f9941",
+        "ca40d570-0815-4259-9ef7-79bf1d9b63ef@f9941",
+        "5829071d-3886-4945-bedb-7fa47fa44323@f9941"
+      ]
+    },
+    "versionCode": 2
+  },
+  "be9897b1-0a2b-4ba4-89e2-fae31b0156bd": {
+    "url": "db://assets/prefabs/bg1.prefab",
+    "value": {
+      "depends": [
+        "0715e0ce-45c6-4120-a921-fcb4a8548f48@f9941"
+      ],
+      "dependScripts": []
+    },
+    "versionCode": 2
+  },
+  "d163c6b6-0e05-4526-a315-9aa70227a857": {
+    "url": "db://assets/prefabs/land.prefab",
+    "value": {
+      "depends": [
+        "2e40a740-3199-456b-8d66-7d9355f5f9cf@f9941"
+      ],
+      "dependScripts": []
+    },
+    "versionCode": 2
+  },
+  "0715e0ce-45c6-4120-a921-fcb4a8548f48": {
+    "url": "db://assets/resources/images/bg_day.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5bb4f890-9e04-486e-8e01-26ada5df107b": {
+    "url": "db://assets/resources/images/bird0_0.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "baf135e9-f99a-4adf-b16e-2a7da92849c3": {
+    "url": "db://assets/resources/images/bird0_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ca40d570-0815-4259-9ef7-79bf1d9b63ef": {
+    "url": "db://assets/resources/images/bird0_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5829071d-3886-4945-bedb-7fa47fa44323": {
+    "url": "db://assets/resources/images/bird0_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0715e0ce-45c6-4120-a921-fcb4a8548f48@6c48a": {
+    "url": "db://assets/resources/images/bg_day.png@6c48a",
+    "value": {
+      "depends": [
+        "0715e0ce-45c6-4120-a921-fcb4a8548f48"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5bb4f890-9e04-486e-8e01-26ada5df107b@6c48a": {
+    "url": "db://assets/resources/images/bird0_0.png@6c48a",
+    "value": {
+      "depends": [
+        "5bb4f890-9e04-486e-8e01-26ada5df107b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ca40d570-0815-4259-9ef7-79bf1d9b63ef@6c48a": {
+    "url": "db://assets/resources/images/bird0_2.png@6c48a",
+    "value": {
+      "depends": [
+        "ca40d570-0815-4259-9ef7-79bf1d9b63ef"
+      ]
+    },
+    "versionCode": 1
+  },
+  "baf135e9-f99a-4adf-b16e-2a7da92849c3@6c48a": {
+    "url": "db://assets/resources/images/bird0_1.png@6c48a",
+    "value": {
+      "depends": [
+        "baf135e9-f99a-4adf-b16e-2a7da92849c3"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0715e0ce-45c6-4120-a921-fcb4a8548f48@f9941": {
+    "url": "db://assets/resources/images/bg_day.png@f9941",
+    "value": {
+      "depends": [
+        "0715e0ce-45c6-4120-a921-fcb4a8548f48@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2e40a740-3199-456b-8d66-7d9355f5f9cf": {
+    "url": "db://assets/resources/images/land.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5829071d-3886-4945-bedb-7fa47fa44323@6c48a": {
+    "url": "db://assets/resources/images/bird0_3.png@6c48a",
+    "value": {
+      "depends": [
+        "5829071d-3886-4945-bedb-7fa47fa44323"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5bb4f890-9e04-486e-8e01-26ada5df107b@f9941": {
+    "url": "db://assets/resources/images/bird0_0.png@f9941",
+    "value": {
+      "depends": [
+        "5bb4f890-9e04-486e-8e01-26ada5df107b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d1c5a140-438d-4899-b8fc-f82f041496ef": {
+    "url": "db://assets/resources/images/pipe_down.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ca40d570-0815-4259-9ef7-79bf1d9b63ef@f9941": {
+    "url": "db://assets/resources/images/bird0_2.png@f9941",
+    "value": {
+      "depends": [
+        "ca40d570-0815-4259-9ef7-79bf1d9b63ef@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "baf135e9-f99a-4adf-b16e-2a7da92849c3@f9941": {
+    "url": "db://assets/resources/images/bird0_1.png@f9941",
+    "value": {
+      "depends": [
+        "baf135e9-f99a-4adf-b16e-2a7da92849c3@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d053b1fd-e852-4d12-a53a-bdd812747502": {
+    "url": "db://assets/resources/images/pipe_up.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5829071d-3886-4945-bedb-7fa47fa44323@f9941": {
+    "url": "db://assets/resources/images/bird0_3.png@f9941",
+    "value": {
+      "depends": [
+        "5829071d-3886-4945-bedb-7fa47fa44323@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2e40a740-3199-456b-8d66-7d9355f5f9cf@6c48a": {
+    "url": "db://assets/resources/images/land.png@6c48a",
+    "value": {
+      "depends": [
+        "2e40a740-3199-456b-8d66-7d9355f5f9cf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d1c5a140-438d-4899-b8fc-f82f041496ef@6c48a": {
+    "url": "db://assets/resources/images/pipe_down.png@6c48a",
+    "value": {
+      "depends": [
+        "d1c5a140-438d-4899-b8fc-f82f041496ef"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2e40a740-3199-456b-8d66-7d9355f5f9cf@f9941": {
+    "url": "db://assets/resources/images/land.png@f9941",
+    "value": {
+      "depends": [
+        "2e40a740-3199-456b-8d66-7d9355f5f9cf@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d053b1fd-e852-4d12-a53a-bdd812747502@6c48a": {
+    "url": "db://assets/resources/images/pipe_up.png@6c48a",
+    "value": {
+      "depends": [
+        "d053b1fd-e852-4d12-a53a-bdd812747502"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d1c5a140-438d-4899-b8fc-f82f041496ef@f9941": {
+    "url": "db://assets/resources/images/pipe_down.png@f9941",
+    "value": {
+      "depends": [
+        "d1c5a140-438d-4899-b8fc-f82f041496ef@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d053b1fd-e852-4d12-a53a-bdd812747502@f9941": {
+    "url": "db://assets/resources/images/pipe_up.png@f9941",
+    "value": {
+      "depends": [
+        "d053b1fd-e852-4d12-a53a-bdd812747502@6c48a"
+      ]
+    },
+    "versionCode": 1
+  }
+}

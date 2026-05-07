@@ -1,0 +1,167 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "animations": {
+      "time": 1778153999257.8958,
+      "uuid": "6eb24411-cdfa-49f7-9216-4619e2c8f4b8"
+    },
+    "prefabs": {
+      "time": 1778153999272.713,
+      "uuid": "876ae428-7011-4145-b43b-e89282e05a74"
+    },
+    "resources": {
+      "time": 1778153999282.0474,
+      "uuid": "0679ead7-2f83-4674-afd0-46d6d05a1555"
+    },
+    "scripts": {
+      "time": 1778153999339.1604,
+      "uuid": "aad6da21-fad9-4627-85f0-a7e977a43a7d"
+    },
+    "resources\\images": {
+      "time": 1778153999313.1533,
+      "uuid": "71b2ed3d-dc23-476a-aa76-b9ef74ae5934"
+    },
+    "scripts\\bgControl.ts": {
+      "time": 1754122086000,
+      "uuid": "f6f28ad6-ae3d-416a-b42a-3dc298a0f8f1"
+    },
+    "scripts\\birdControl.ts": {
+      "time": 1754122086000,
+      "uuid": "4fb3be0f-4388-46df-9a26-8caa69595bdd"
+    },
+    "scripts\\pipeControl-001.ts": {
+      "time": 1778135334596.007,
+      "uuid": "d383274c-9656-4091-9b51-c1df2f089ec0"
+    },
+    "scripts\\pipeControl.ts": {
+      "time": 1778135137049.8523,
+      "uuid": "5a8c70e7-ca3e-43df-89f9-c4119cf4b435"
+    },
+    "scripts\\StateManager.ts": {
+      "time": 1754122086000,
+      "uuid": "0365aa7b-03ea-4ac2-bc45-ff9bc6b35a60"
+    },
+    "scripts\\titleControl.ts": {
+      "time": 1754122086000,
+      "uuid": "b7779df4-9c57-4973-9413-3a4f084366a6"
+    },
+    "animations.meta": {
+      "time": 1754122086000
+    },
+    "prefabs.meta": {
+      "time": 1754122086000
+    },
+    "resources.meta": {
+      "time": 1754122086000
+    },
+    "scripts.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images.meta": {
+      "time": 1754122086000
+    },
+    "scripts\\bgControl.ts.meta": {
+      "time": 1754122086000
+    },
+    "scripts\\birdControl.ts.meta": {
+      "time": 1754122086000
+    },
+    "scripts\\pipeControl-001.ts.meta": {
+      "time": 1778135035758.073
+    },
+    "scripts\\pipeControl.ts.meta": {
+      "time": 1754122086000
+    },
+    "scripts\\StateManager.ts.meta": {
+      "time": 1754122086000
+    },
+    "scripts\\titleControl.ts.meta": {
+      "time": 1754122086000
+    },
+    "scene.scene": {
+      "time": 1778154141500.0022,
+      "uuid": "3213dd78-cf3a-41d9-8ed6-b45effcc44c2"
+    },
+    "animations\\fly.anim": {
+      "time": 1754122086000,
+      "uuid": "335da64c-dc76-4b2c-ad9d-103cdf8f6486"
+    },
+    "prefabs\\bg1.prefab": {
+      "time": 1754122086000,
+      "uuid": "be9897b1-0a2b-4ba4-89e2-fae31b0156bd"
+    },
+    "prefabs\\land.prefab": {
+      "time": 1754122086000,
+      "uuid": "d163c6b6-0e05-4526-a315-9aa70227a857"
+    },
+    "resources\\images\\bg_day.png": {
+      "time": 1754122086000,
+      "uuid": "0715e0ce-45c6-4120-a921-fcb4a8548f48"
+    },
+    "resources\\images\\bird0_0.png": {
+      "time": 1754122086000,
+      "uuid": "5bb4f890-9e04-486e-8e01-26ada5df107b"
+    },
+    "resources\\images\\bird0_1.png": {
+      "time": 1754122086000,
+      "uuid": "baf135e9-f99a-4adf-b16e-2a7da92849c3"
+    },
+    "resources\\images\\bird0_2.png": {
+      "time": 1754122086000,
+      "uuid": "ca40d570-0815-4259-9ef7-79bf1d9b63ef"
+    },
+    "resources\\images\\bird0_3.png": {
+      "time": 1754122086000,
+      "uuid": "5829071d-3886-4945-bedb-7fa47fa44323"
+    },
+    "resources\\images\\land.png": {
+      "time": 1754122086000,
+      "uuid": "2e40a740-3199-456b-8d66-7d9355f5f9cf"
+    },
+    "resources\\images\\pipe_down.png": {
+      "time": 1754122086000,
+      "uuid": "d1c5a140-438d-4899-b8fc-f82f041496ef"
+    },
+    "resources\\images\\pipe_up.png": {
+      "time": 1754122086000,
+      "uuid": "d053b1fd-e852-4d12-a53a-bdd812747502"
+    },
+    "scene.scene.meta": {
+      "time": 1754122086000
+    },
+    "prefabs\\land.prefab.meta": {
+      "time": 1754122086000
+    },
+    "prefabs\\bg1.prefab.meta": {
+      "time": 1754122086000
+    },
+    "animations\\fly.anim.meta": {
+      "time": 1778066804111.197
+    },
+    "resources\\images\\bg_day.png.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images\\bird0_0.png.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images\\bird0_2.png.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images\\bird0_1.png.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images\\bird0_3.png.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images\\land.png.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images\\pipe_down.png.meta": {
+      "time": 1754122086000
+    },
+    "resources\\images\\pipe_up.png.meta": {
+      "time": 1754122086000
+    }
+  },
+  "missing": {}
+}

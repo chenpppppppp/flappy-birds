@@ -1,0 +1,30 @@
+{
+    "version": "1.0.1",
+    "data": {
+        "paths": [
+            "animations",
+            "prefabs",
+            "resources",
+            "scripts",
+            "resources\\images",
+            "scripts\\bgControl.ts",
+            "scripts\\birdControl.ts",
+            "scripts\\pipeControl-001.ts",
+            "scripts\\pipeControl.ts",
+            "scripts\\StateManager.ts",
+            "scripts\\titleControl.ts",
+            "scene.scene",
+            "animations\\fly.anim",
+            "prefabs\\bg1.prefab",
+            "prefabs\\land.prefab",
+            "resources\\images\\bg_day.png",
+            "resources\\images\\bird0_0.png",
+            "resources\\images\\bird0_1.png",
+            "resources\\images\\bird0_2.png",
+            "resources\\images\\bird0_3.png",
+            "resources\\images\\land.png",
+            "resources\\images\\pipe_down.png",
+            "resources\\images\\pipe_up.png"
+        ]
+    }
+}
